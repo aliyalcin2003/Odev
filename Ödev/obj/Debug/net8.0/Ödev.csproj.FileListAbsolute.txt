@@ -1,0 +1,15 @@
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\bin\Debug\net8.0\Ödev.exe
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\bin\Debug\net8.0\Ödev.deps.json
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\bin\Debug\net8.0\Ödev.runtimeconfig.json
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\bin\Debug\net8.0\Ödev.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\bin\Debug\net8.0\Ödev.pdb
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.AssemblyInfoInputs.cache
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.AssemblyInfo.cs
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.csproj.CoreCompileInputs.cache
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\refint\Ödev.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.pdb
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.genruntimeconfig.cache
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\ref\Ödev.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Ödev\obj\Debug\net8.0\Ödev.sourcelink.json
